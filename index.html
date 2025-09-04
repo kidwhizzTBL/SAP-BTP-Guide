@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAP BTP Architecture Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>SAP BTP Guide</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#architecture" class="nav-link" data-section="architecture">Architecture</a></li>
+                <li><a href="#pillars" class="nav-link" data-section="pillars">Four Pillars</a></li>
+                <li><a href="#implementation" class="nav-link" data-section="implementation">Implementation</a></li>
+                <li><a href="#governance" class="nav-link" data-section="governance">Governance</a></li>
+                <li><a href="#advanced" class="nav-link" data-section="advanced">Advanced</a></li>
+                <li><a href="#trends" class="nav-link" data-section="trends">Future Trends</a></li>
+                <li><a href="#glossary" class="nav-link" data-section="glossary">Glossary</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">☰</button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <h1>SAP Business Technology Platform</h1>
+                    <p class="hero-subtitle">Your complete guide to SAP BTP architecture, implementation, and governance</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">55%</div>
+                            <div class="stat-label">SAP customers using BTP</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">73%</div>
+                            <div class="stat-label">BTP users leveraging for S/4HANA transformation</div>
+                        </div>
+                    </div>
+                    
+                    <div class="key-objectives">
+                        <h3>Primary Objectives</h3>
+                        <div class="objectives-grid">
+                            <div class="objective-card">
+                                <h4>Accelerate Innovation</h4>
+                                <p>Drive digital transformation with modern development tools and AI capabilities</p>
+                            </div>
+                            <div class="objective-card">
+                                <h4>Integrate Everything</h4>
+                                <p>Connect all your systems and data sources seamlessly</p>
+                            </div>
+                            <div class="objective-card">
+                                <h4>Unlock Data Value</h4>
+                                <p>Transform data into actionable insights for better decision making</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cta-section">
+                        <button class="btn btn--primary btn--lg" onclick="navigateToSection('architecture')">
+                            Get Started with Architecture
+                        </button>
+                        <button class="btn btn--outline btn--lg" onclick="navigateToSection('implementation')">
+                            View Implementation Guide
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Architecture Section -->
+        <section id="architecture" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Architecture Overview</h2>
+                    <p>Understanding the foundational structure of SAP BTP</p>
+                </div>
+                
+                <div class="architecture-intro">
+                    <h3>What, Why, Where of SAP BTP</h3>
+                    <div class="architecture-grid">
+                        <div class="architecture-card">
+                            <h4>What is SAP BTP?</h4>
+                            <p>A comprehensive platform-as-a-service that enables you to integrate, extend, and build applications in the cloud</p>
+                        </div>
+                        <div class="architecture-card">
+                            <h4>Why use SAP BTP?</h4>
+                            <p>To accelerate innovation, integrate everything, and unlock the value of your data across hybrid landscapes</p>
+                        </div>
+                        <div class="architecture-card">
+                            <h4>Where does it run?</h4>
+                            <p>Multi-cloud environment with runtime options including Cloud Foundry for maximum flexibility</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="account-structure">
+                    <h3>Account Structure Hierarchy</h3>
+                    <div class="hierarchy-visual">
+                        <div class="hierarchy-level">
+                            <div class="hierarchy-card global-account">
+                                <h4>Global Account</h4>
+                                <p>The highest-level account representing your commercial contract with SAP</p>
+                                <ul>
+                                    <li>Contains regions, entitlements, and users</li>
+                                    <li>Commercial contract representation</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="hierarchy-arrow">↓</div>
+                        <div class="hierarchy-level">
+                            <div class="hierarchy-card directories">
+                                <h4>Directories (Optional)</h4>
+                                <p>Organizational layer to group subaccounts</p>
+                                <ul>
+                                    <li>Examples: Finance, HR, Sales</li>
+                                    <li>Logical grouping of resources</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="hierarchy-arrow">↓</div>
+                        <div class="hierarchy-level">
+                            <div class="hierarchy-card subaccounts">
+                                <h4>Subaccounts</h4>
+                                <p>Independent environments for applications and services</p>
+                                <ul>
+                                    <li>Typical setup: Development, Testing, Production</li>
+                                    <li>Deployment and service enablement</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="runtime-environments">
+                    <h3>Runtime Environments</h3>
+                    <div class="runtime-card">
+                        <h4>Cloud Foundry</h4>
+                        <p>Open-source standard for deploying, running, and scaling applications</p>
+                        <div class="benefits-list">
+                            <div class="benefit">No server infrastructure management</div>
+                            <div class="benefit">Push code and platform handles the rest</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Four Pillars Section -->
+        <section id="pillars" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Four Pillars of SAP BTP</h2>
+                    <p>The core capabilities that power your digital transformation</p>
+                </div>
+                
+                <div class="pillars-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-pillar="development">Application Development</button>
+                        <button class="tab-btn" data-pillar="data">Data & Analytics</button>
+                        <button class="tab-btn" data-pillar="integration">Integration</button>
+                        <button class="tab-btn" data-pillar="ai">Artificial Intelligence</button>
+                    </div>
+                    
+                    <div class="tab-content">
+                        <!-- Application Development Tab -->
+                        <div id="development" class="pillar-content active">
+                            <h3>Application Development and Automation</h3>
+                            <div class="services-grid">
+                                <div class="service-card">
+                                    <h4>SAP Business Application Studio (BAS)</h4>
+                                    <p>Cloud-based IDE for professional developers</p>
+                                    <div class="service-target">Target: Professional Developers</div>
+                                </div>
+                                <div class="service-card">
+                                    <h4>SAP Build Apps</h4>
+                                    <p>No-code/low-code platform with drag-and-drop interface</p>
+                                    <div class="service-target">Target: Business Users (Citizen Developers)</div>
+                                </div>
+                                <div class="service-card">
+                                    <h4>SAP Build Process Automation</h4>
+                                    <p>Workflow management and RPA in a single tool</p>
+                                    <div class="capabilities">
+                                        <span>Workflow design</span>
+                                        <span>Digital forms</span>
+                                        <span>Task automation</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Data & Analytics Tab -->
+                        <div id="data" class="pillar-content">
+                            <h3>Data and Analytics</h3>
+                            <div class="data-categories">
+                                <div class="category-section">
+                                    <h4>Data Management</h4>
+                                    <div class="services-grid">
+                                        <div class="service-card">
+                                            <h4>SAP Datasphere</h4>
+                                            <p>Business data fabric for connecting and harmonizing data sources</p>
+                                        </div>
+                                        <div class="service-card">
+                                            <h4>SAP HANA Cloud</h4>
+                                            <p>High-performance, in-memory database-as-a-service</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="category-section">
+                                    <h4>Business Intelligence</h4>
+                                    <div class="services-grid">
+                                        <div class="service-card">
+                                            <h4>SAP Analytics Cloud (SAC)</h4>
+                                            <p>Single solution for business intelligence, planning, and predictive analytics</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Integration Tab -->
+                        <div id="integration" class="pillar-content">
+                            <h3>Integration</h3>
+                            <div class="integration-suite">
+                                <div class="core-service">
+                                    <h4>SAP Integration Suite</h4>
+                                    <p>Integration Platform as a Service (iPaaS)</p>
+                                    <div class="components-grid">
+                                        <div class="component-card">
+                                            <h5>Cloud Integration (CPI)</h5>
+                                            <p>Build integration flows (iFlows) to connect systems and orchestrate business processes</p>
+                                        </div>
+                                        <div class="component-card">
+                                            <h5>API Management</h5>
+                                            <p>Securely publish, manage, and monitor APIs</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="additional-resources">
+                                    <h4>SAP API Business Hub</h4>
+                                    <p>Catalog of pre-built integrations, APIs, and events for hundreds of applications</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- AI Tab -->
+                        <div id="ai" class="pillar-content">
+                            <h3>Artificial Intelligence (AI)</h3>
+                            <p class="ai-focus">Business-relevant, reliable, and responsible AI</p>
+                            <div class="ai-services">
+                                <div class="services-grid">
+                                    <div class="service-card">
+                                        <h4>Document Information Extraction</h4>
+                                        <p>Automatically scan and extract data from business documents</p>
+                                    </div>
+                                    <div class="service-card">
+                                        <h4>Personalized Recommendation</h4>
+                                        <p>Provide intelligent product recommendations based on behavior</p>
+                                    </div>
+                                    <div class="service-card">
+                                        <h4>Generative AI Hub</h4>
+                                        <p>Secure access and management of Large Language Models (LLMs)</p>
+                                    </div>
+                                </div>
+                                <div class="joule-section">
+                                    <div class="joule-card">
+                                        <h4>Joule - SAP's AI Copilot</h4>
+                                        <p>SAP's AI copilot embedded within applications for intelligent assistance</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Implementation Section -->
+        <section id="implementation" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Implementation Guide</h2>
+                    <p>Four phases to successful SAP BTP implementation</p>
+                </div>
+                
+                <div class="implementation-phases">
+                    <div class="phase-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="phase-markers">
+                            <div class="phase-marker active" data-phase="1">1</div>
+                            <div class="phase-marker" data-phase="2">2</div>
+                            <div class="phase-marker" data-phase="3">3</div>
+                            <div class="phase-marker" data-phase="4">4</div>
+                        </div>
+                    </div>
+                    
+                    <div class="phases-content">
+                        <div class="phase-card active" data-phase="1">
+                            <h3>Phase 1: Assess and Plan</h3>
+                            <div class="phase-activities">
+                                <h4>Key Activities:</h4>
+                                <ul>
+                                    <li>Assess business needs and identify pain points</li>
+                                    <li>Define scope and objectives</li>
+                                    <li>Set measurable success criteria</li>
+                                </ul>
+                            </div>
+                            <div class="critical-questions">
+                                <h4>Critical Questions:</h4>
+                                <ul>
+                                    <li>Which business processes are inefficient and could be automated?</li>
+                                    <li>Where are our data silos preventing complete customer view?</li>
+                                    <li>What new digital products or services could provide competitive edge?</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="phase-card" data-phase="2">
+                            <h3>Phase 2: Design and Architect</h3>
+                            <div class="phase-activities">
+                                <h4>Key Activities:</h4>
+                                <ul>
+                                    <li>Create solution blueprint</li>
+                                    <li>Design end-to-end architecture and data models</li>
+                                    <li>Leverage SAP BTP Guidance Framework</li>
+                                    <li>Use Reference Architectures from SAP Discovery Center</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="phase-card" data-phase="3">
+                            <h3>Phase 3: Develop and Test</h3>
+                            <div class="phase-activities">
+                                <h4>Key Activities:</h4>
+                                <ul>
+                                    <li>Build the solution using BAS or SAP Build</li>
+                                    <li>Follow extension methodologies (clean core approach)</li>
+                                    <li>Conduct rigorous testing (functional, performance, security)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="phase-card" data-phase="4">
+                            <h3>Phase 4: Deploy and Operate</h3>
+                            <div class="phase-activities">
+                                <h4>Key Activities:</h4>
+                                <ul>
+                                    <li>Coordinated release to production</li>
+                                    <li>Training and support for end users</li>
+                                    <li>Lifecycle management with tools like SAP Cloud ALM</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-navigation">
+                        <button class="btn btn--secondary" id="prevPhase">← Previous</button>
+                        <button class="btn btn--primary" id="nextPhase">Next →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Governance Section -->
+        <section id="governance" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Governance Framework</h2>
+                    <p>Essential governance practices for successful BTP implementation</p>
+                </div>
+                
+                <div class="governance-importance">
+                    <h3>Why Governance is Crucial</h3>
+                    <div class="importance-grid">
+                        <div class="importance-card">Control costs and prevent budget overruns</div>
+                        <div class="importance-card">Ensure security and compliance</div>
+                        <div class="importance-card">Enable efficient processes and scalability</div>
+                        <div class="importance-card">Provide stable framework for sustainable operation</div>
+                    </div>
+                </div>
+                
+                <div class="governance-components">
+                    <h3>Core Components</h3>
+                    <div class="components-accordion">
+                        <div class="accordion-item">
+                            <div class="accordion-header" data-target="account-mgmt">
+                                <h4>Account and Resource Management</h4>
+                                <span class="accordion-icon">+</span>
+                            </div>
+                            <div class="accordion-content" id="account-mgmt">
+                                <ul>
+                                    <li>Account structure definition</li>
+                                    <li>Naming conventions</li>
+                                    <li>Resource allocation processes</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header" data-target="security-compliance">
+                                <h4>Security and Compliance</h4>
+                                <span class="accordion-icon">+</span>
+                            </div>
+                            <div class="accordion-content" id="security-compliance">
+                                <ul>
+                                    <li>Identity and Access Management (SSO integration)</li>
+                                    <li>Role and Authorization Management (least privilege)</li>
+                                    <li>Data Security and Privacy (GDPR/CCPA compliance)</li>
+                                    <li>Security Monitoring and audits</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header" data-target="cost-mgmt">
+                                <h4>Cost Management and Control</h4>
+                                <span class="accordion-icon">+</span>
+                            </div>
+                            <div class="accordion-content" id="cost-mgmt">
+                                <ul>
+                                    <li>Budgeting and forecasting with pricing estimator</li>
+                                    <li>Active monitoring of Cost and Usage dashboard</li>
+                                    <li>Alerting and reporting for spending thresholds</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header" data-target="team-setup">
+                                <h4>Team Setup and Roles</h4>
+                                <span class="accordion-icon">+</span>
+                            </div>
+                            <div class="accordion-content" id="team-setup">
+                                <ul>
+                                    <li>Clearly defined responsibilities (RACI matrix)</li>
+                                    <li>Cross-functional collaboration processes</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="coe-section">
+                    <h3>Center of Excellence (CoE)</h3>
+                    <div class="coe-card">
+                        <p>Central, cross-functional team acting as custodian of BTP platform</p>
+                        <h4>Key Responsibilities:</h4>
+                        <ul>
+                            <li>Setting the guardrails and enforcing governance policies</li>
+                            <li>Providing reusable assets and best-practice guides</li>
+                            <li>Knowledge transfer and training</li>
+                            <li>Platform evolution and feature evaluation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced Topics Section -->
+        <section id="advanced" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Advanced Topics</h2>
+                    <p>Advanced practices for enterprise-scale BTP implementations</p>
+                </div>
+                
+                <div class="advanced-topics-grid">
+                    <div class="topic-card">
+                        <h3>Infrastructure as Code (IaC)</h3>
+                        <p>Define entire BTP environment in configuration files</p>
+                        <div class="topic-details">
+                            <h4>Key Tool: Terraform with SAP BTP Provider</h4>
+                            <div class="benefits">
+                                <span class="benefit-tag">Consistency</span>
+                                <span class="benefit-tag">Repeatability</span>
+                                <span class="benefit-tag">Version Control</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="topic-card">
+                        <h3>DevOps and CI/CD</h3>
+                        <p>Automated software delivery pipeline</p>
+                        <div class="topic-details">
+                            <h4>SAP Continuous Integration and Delivery service</h4>
+                            <div class="pipeline-steps">
+                                <div class="pipeline-step">Developer pushes code</div>
+                                <div class="pipeline-arrow">→</div>
+                                <div class="pipeline-step">Pipeline triggered</div>
+                                <div class="pipeline-arrow">→</div>
+                                <div class="pipeline-step">Build & test</div>
+                                <div class="pipeline-arrow">→</div>
+                                <div class="pipeline-step">Auto deployment</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="topic-card">
+                        <h3>Cost Optimization</h3>
+                        <p>Strategic approach to cost management</p>
+                        <div class="topic-details">
+                            <div class="optimization-cycle">
+                                <div class="cycle-step">Estimation</div>
+                                <div class="cycle-arrow">→</div>
+                                <div class="cycle-step">Monitoring</div>
+                                <div class="cycle-arrow">→</div>
+                                <div class="cycle-step">Optimization</div>
+                            </div>
+                            <div class="tools-list">
+                                <div class="tool">SAP Discovery Center pricing estimator</div>
+                                <div class="tool">Cost and Usage dashboard</div>
+                                <div class="tool">Proactive billing alerts</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="topic-card">
+                        <h3>Performance Optimization</h3>
+                        <p>Maximize system performance and scalability</p>
+                        <div class="topic-details">
+                            <h4>Key Techniques:</h4>
+                            <ul>
+                                <li>AI Model Tuning (fine-tuning LLMs for specific use cases)</li>
+                                <li>Centralized Monitoring with SAP Cloud ALM</li>
+                                <li>Anomaly detection and proactive alerting</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Trends Section -->
+        <section id="trends" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Future Trends</h2>
+                    <p>Key trends shaping the future of SAP BTP</p>
+                </div>
+                
+                <div class="trends-overview">
+                    <h3>Key Trends for 2025 and Beyond</h3>
+                    <div class="trends-list">
+                        <div class="trend-item">BTP as foundational layer for modern enterprise</div>
+                        <div class="trend-item">Rise of Generative AI integration</div>
+                        <div class="trend-item">Focus on Intelligent and Sustainable Enterprise</div>
+                    </div>
+                </div>
+                
+                <div class="generative-ai-section">
+                    <h3>Generative AI Revolution</h3>
+                    <div class="ai-features">
+                        <div class="joule-highlight">
+                            <h4>Joule - AI Copilot</h4>
+                            <p>AI copilot embedded within SAP applications</p>
+                            <div class="joule-capabilities">
+                                <span class="capability">Task completion assistance</span>
+                                <span class="capability">Complex question answering</span>
+                                <span class="capability">Work automation with natural language</span>
+                            </div>
+                        </div>
+                        
+                        <div class="ai-hub-evolution">
+                            <h4>AI Hub Evolution</h4>
+                            <p>Gateway to variety of LLMs for embedding AI in custom applications</p>
+                        </div>
+                        
+                        <div class="business-focus">
+                            <h4>Business Focus</h4>
+                            <p>Relevant, reliable, and responsible AI for business contexts</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="enterprise-vision">
+                    <h3>Intelligent and Sustainable Enterprise</h3>
+                    <div class="vision-grid">
+                        <div class="vision-card">
+                            <h4>Intelligent Enterprise</h4>
+                            <p>BTP enables automation and insight through integrated processes and AI</p>
+                        </div>
+                        <div class="vision-card">
+                            <h4>Sustainable Enterprise</h4>
+                            <p>BTP supports carbon emission tracking, logistics optimization, and environmental compliance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Glossary Section -->
+        <section id="glossary" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Glossary</h2>
+                    <p>Essential SAP BTP terms and definitions</p>
+                </div>
+                
+                <div class="search-section">
+                    <input type="text" class="form-control" id="glossarySearch" placeholder="Search glossary terms...">
+                </div>
+                
+                <div class="glossary-grid" id="glossaryTerms">
+                    <!-- Terms will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
